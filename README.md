@@ -16,7 +16,7 @@ README.md
 6. Created this README file
 
 ## Challenges Faced
-- Example: Claude code extension not showing after install
+- Claude code extension not showing after install
 
 ## Solutions
 - Restarted Cursor uninstalled and reinstalled the claude code extension
